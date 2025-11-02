@@ -1,0 +1,27 @@
+{
+  "resourceType": "ConceptMap",
+  "group": [
+    {
+      "source": "NAMASTE",
+      "target": "ICD-11",
+      "element": [
+        {
+          "code": "SK50",
+          "display": "Scalp affliction disorder (NAMASTE)",
+          "target": [
+            {
+              "code": "1952938548",
+              "display": "Scalp affliction disorder (TM2)",
+              "equivalence": "relatedto"
+            },
+            {
+              "code": "EG30.0",
+              "display": "Scalp folliculitis (MMS)",
+              "equivalence": "narrower"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
